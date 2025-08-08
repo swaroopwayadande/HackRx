@@ -1,0 +1,7 @@
+pandas
+numpy
+spacy
+sentence-transformers
+faiss-cpu
+python-docx
+PyPDF2

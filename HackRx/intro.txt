@@ -1,0 +1,24 @@
+{
+  "project_title": "DocuQuery: Intelligent Document Decision Assistant",
+  "problem_statement": "In the insurance and healthcare sectors, stakeholders often need to extract relevant information from large unstructured documents like policy documents, contracts, and emails. This process can be time-consuming and prone to errors, especially when queries are vague or incomplete.",
+  "proposed_solution": "DocuQuery is an AI-powered system that leverages Large Language Models and semantic search techniques to process natural language queries and retrieve relevant information from unstructured documents. It uses Named Entity Recognition to parse user queries, retrieves relevant clauses using embeddings, and evaluates them to provide structured decisions.",
+  "target_users": "Insurance companies, healthcare providers, legal firms, and compliance departments.",
+  "dataset_source": "Kaggle - Insurance Policy Dataset (https://www.kaggle.com/datasets/benroshan/insurance-policy-dataset)",
+  "core_features": [
+    "Named Entity Recognition for query extraction",
+    "Semantic search using Sentence-BERT for clause retrieval",
+    "Decision logic evaluation based on retrieved clauses"
+  ],
+  "technology_stack": [
+    "Python for backend development",
+    "spaCy for Named Entity Recognition",
+    "SentenceTransformers for semantic embeddings",
+    "FAISS or Chroma for efficient similarity search"
+  ],
+  "sample_natural_language_queries": [
+    "Can I claim for my surgery in New York?",
+    "What is the duration of my policy?",
+    "Is my claim approved for the recent hospitalization?"
+  ],
+  "expected_outcomes": "Streamlined decision-making process, reduced time spent on document review, and improved accuracy in claims processing."
+}
